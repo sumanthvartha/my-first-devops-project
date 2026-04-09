@@ -1,0 +1,14 @@
+name: first-workflow
+on: workflow_dispatch
+jobs:
+  firstjob:  
+    runs-on: ubuntu-latest
+    steps:
+      - name: print greetings
+        run: echo "hi helllo sumanth"
+      - name: print state
+        run: echo "hows your day going"
+        
+       
+  
+  
